@@ -1,4 +1,4 @@
 ## Verkefni
 
-* Verkefni 3.1 Arduino box
+* [Verkefni 3.1 Arduino casing](https://github.com/Egillari/Verksmidja1/wiki/Verkefni-3.1-Arduino-casing)
 * Verkefni 3.2 Geymslu kassi 
