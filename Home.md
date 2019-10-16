@@ -1,1 +1,2 @@
-Þetta er stöffið mitt í verksmiðu 1
+### Verkefni 3 (20%)
+* 3.1 Arduino hulstur(Tinkercad)
