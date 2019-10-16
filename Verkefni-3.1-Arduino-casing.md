@@ -1,1 +1,4 @@
-Hér kemur skýrsla bráðum
+### Skýrsla um Arduino casing
+* Þessi hönnun er notuð sem einskona casing eða hulstur til að nota í kringum Arduino.
+* Ég þurfti að finna út hvernig átti að gera pláss fyrir unstungurnar á Arduino-ið, Hvernig á að loka hulstrinu og hvernig lokið mundi virka með pláss fyrir víra.
+*   
