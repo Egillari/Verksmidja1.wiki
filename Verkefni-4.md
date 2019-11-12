@@ -1,1 +1,7 @@
-verkefni 4 spurningar
+Verkefni 4 spurningar
+Spurning 1:
+ Það er 5V power supply og er notað þegar powerið er ekki í 5 voltum og breytt í 5 volt
+Spurning 2:
+ gagnapininn tengist við LED ljósið á Arduino-inu
+Spurning 3:
+  
