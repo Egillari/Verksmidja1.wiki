@@ -9,5 +9,5 @@
  gagnapininn tengist við LED ljósið á Arduino-inu
 * Spurning 3: Digital er með signal sem geyma info sem data en analog notar bara alvöru signalið
  
-* Spurning 4: "~" merkið þýðir að sá pinni sé kraftmiklri en hinir
+* Spurning 4: "~" merkið þýðir að sá pinni sé kraftmiklri en hinir/getur höndlað stærri hluti
  
