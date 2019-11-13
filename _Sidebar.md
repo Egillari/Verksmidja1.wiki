@@ -1,5 +1,4 @@
 ## Verkefni 3
-
 * [Verkefni 3.1 Arduino casing](https://github.com/Egillari/Verksmidja1/wiki/Verkefni-3.1-Arduino-casing)
 * [Verkefni 3.2 Geymlsu kassi](https://github.com/Egillari/Verksmidja1/wiki/Verkefni-3.2-Arduino-kassi)
 ## Verkefni 4 
