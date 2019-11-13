@@ -1,7 +1,7 @@
 ### Verkefni 4 myndbönd
-* [LED Blink á Brauðbretti](https://www.youtube.com/watch?v=i2DgOLJkho8) 
+* [LED Blink á Brauðbretti Myndband](https://www.youtube.com/watch?v=i2DgOLJkho8) 
 * [Kóði fyrir LED Blink og brauðbretti](https://github.com/Egillari/Verksmidja1/blob/master/Arduino/kóði1)
-* [RGB LEDs](https://www.youtube.com/watch?v=AUXA0tULzCA)
+* [RGB LEDs Myndband](https://www.youtube.com/watch?v=AUXA0tULzCA)
 * [Kóði fyrir RGB LEDs](https://github.com/Egillari/Verksmidja1/blob/master/Arduino/k%C3%B3%C3%B0i2)
 ***
 ### Verkefni 4 spurningar
