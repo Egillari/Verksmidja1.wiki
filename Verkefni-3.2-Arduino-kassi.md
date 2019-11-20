@@ -5,5 +5,6 @@ Svo næst notaði ég mynd sem ég fann á netinnu og notaði trace bitmap til �
 
 * [Tengill á PDF skrá](https://github.com/Egillari/Verksmidja1/blob/master/Myndir/EgillAriboxVERK.pdf)
 ![](https://github.com/Egillari/Verksmidja1/blob/master/Myndir/EgillAriboxVERK.svg)
+![](https://github.com/Egillari/Verksmidja1/blob/master/Myndir/BD0D9BFC-56DD-49B5-9A9E-4D50F09CFDD9.jpeg)
 
 
