@@ -4,4 +4,4 @@
 ## Verkefni 4 
 * [Verkefni 4 Spurningar og myndbönd](https://github.com/Egillari/Verksmidja1/wiki/Verkefni-4)
 ## Verkefni 5
-* [Verkefni 5]()
+* [Verkefni 5](https://github.com/Egillari/Verksmidja1/wiki/Verkefni5)
