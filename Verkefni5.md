@@ -2,9 +2,9 @@
 ### Verkefni 5.1 Pushbutton (Digital Input) 
 [myndband af verkefni 5.1](https://www.youtube.com/watch?v=ZXX_9XzB1gw)  
 [kóðaskrá 5.1](https://github.com/Egillari/Verksmidja1/blob/master/Arduino/kóði3)
-i. Þá mundi takkinn ekki lengur virka á ljósið
-ii. svo hann tengist við takkan
-iii.  
+i. Þá mundi takkinn ekki lengur virka á ljósið  
+ii. svo hann tengist við takkan  
+iii.    
 
 ### Verkefni 5.2 Potentiometer (Analog Input)
 [myndband af verkefni 5.2](https://www.youtube.com/watch?v=8Xhnak8wGiU)  
